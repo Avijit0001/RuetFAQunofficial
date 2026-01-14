@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Intelligent FAQ Assistant for Rajshahi University of Engineering & Technology (RUET) - Get instant answers about admissions, academics, campus life, and more.">
+    <meta name="keywords" content="RUET, Rajshahi University, Engineering, Technology, FAQ, Chatbot, Bangladesh">
+    <title>RUET Intelligent FAQ Assistant | Rajshahi University of Engineering & Technology</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>RUET</h1>
+                        <p>Rajshahi University of Engineering & Technology</p>
+                    </div>
+                </div>
+                <nav class="nav-links">
+                    <a href="https://www.ruet.ac.bd/" target="_blank" class="nav-link">
+                        <i class="fas fa-home"></i> Official Website
+                    </a>
+                    <a href="https://admission.ruet.ac.bd" target="_blank" class="nav-link">
+                        <i class="fas fa-user-graduate"></i> Admission
+                    </a>
+                    <a href="https://library.ruet.ac.bd/" target="_blank" class="nav-link">
+                        <i class="fas fa-book"></i> Library
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-robot"></i>
+                    <span>AI-Powered Assistant</span>
+                </div>
+                <h2 class="hero-title">Intelligent FAQ Assistant</h2>
+                <p class="hero-subtitle">
+                    Get instant, accurate answers about RUET's programs, admissions, campus facilities, and more.
+                    Our AI assistant is here to help you 24/7.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>Since 1964</h3>
+                            <p>Excellence in Engineering</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>3000+</h3>
+                            <p>Active Students</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>200+</h3>
+                            <p>Expert Faculty</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>14</h3>
+                            <p>Departments</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Chat Section -->
+    <main class="main-content">
+        <div class="container">
+            <div class="chat-wrapper">
+                <!-- Quick Questions Sidebar -->
+                <aside class="quick-questions">
+                    <h3 class="sidebar-title">
+                        <i class="fas fa-lightbulb"></i>
+                        Quick Questions
+                    </h3>
+                    <div class="quick-question-list">
+                        <button class="quick-question-btn" data-question="What is RUET and when was it established?">
+                            <i class="fas fa-question-circle"></i>
+                            <span>About RUET</span>
+                        </button>
+                        <button class="quick-question-btn"
+                            data-question="What are the admission requirements for undergraduate programs?">
+                            <i class="fas fa-user-plus"></i>
+                            <span>Admission Requirements</span>
+                        </button>
+                        <button class="quick-question-btn"
+                            data-question="What departments and programs does RUET offer?">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Programs & Departments</span>
+                        </button>
+                        <button class="quick-question-btn" data-question="How can I reach RUET campus from Dhaka?">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <span>Campus Location</span>
+                        </button>
+                        <button class="quick-question-btn" data-question="What facilities are available on campus?">
+                            <i class="fas fa-building"></i>
+                            <span>Campus Facilities</span>
+                        </button>
+                        <button class="quick-question-btn" data-question="Tell me about postgraduate programs at RUET">
+                            <i class="fas fa-user-graduate"></i>
+                            <span>Postgraduate Studies</span>
+                        </button>
+                        <button class="quick-question-btn" data-question="What is the vision and mission of RUET?">
+                            <i class="fas fa-bullseye"></i>
+                            <span>Vision & Mission</span>
+                        </button>
+                        <button class="quick-question-btn" data-question="How many students can enroll each year?">
+                            <i class="fas fa-users"></i>
+                            <span>Student Enrollment</span>
+                        </button>
+                    </div>
+                </aside>
+
+                <!-- Chat Container -->
+                <div class="chat-container">
+                    <div class="chat-header">
+                        <div class="chat-header-info">
+                            <div class="chat-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="chat-header-text">
+                                <h3>RUET Assistant</h3>
+                                <p class="status">
+                                    <span class="status-indicator"></span>
+                                    Online & Ready to Help
+                                </p>
+                            </div>
+                        </div>
+                        <div class="chat-actions">
+                            <button class="action-btn" id="clearChatBtn" title="Clear conversation">
+                                <i class="fas fa-trash-alt"></i>
+                            </button>
+                            <button class="action-btn" id="downloadChatBtn" title="Download conversation">
+                                <i class="fas fa-download"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="chat-messages" id="chatMessages">
+                        <!-- Welcome Message -->
+                        <div class="message bot-message">
+                            <div class="message-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <div class="message-bubble">
+                                    <p>Welcome to the RUET Intelligent FAQ Assistant! 👋</p>
+                                    <p>I'm here to help you with information about:</p>
+                                    <ul>
+                                        <li>📚 Academic programs and departments</li>
+                                        <li>🎓 Admission procedures and requirements</li>
+                                        <li>🏛️ Campus facilities and services</li>
+                                        <li>📍 Location and transportation</li>
+                                        <li>🔬 Research and innovation</li>
+                                        <li>📞 Contact information</li>
+                                    </ul>
+                                    <p>Feel free to ask me anything about RUET!</p>
+                                </div>
+                                <div class="message-time">Just now</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-input-container">
+                        <div class="typing-indicator" id="typingIndicator">
+                            <div class="typing-dot"></div>
+                            <div class="typing-dot"></div>
+                            <div class="typing-dot"></div>
+                        </div>
+                        <form class="chat-input-form" id="chatForm">
+                            <div class="input-wrapper">
+                                <textarea id="messageInput" class="message-input"
+                                    placeholder="Ask me anything about RUET..." rows="1" maxlength="500"></textarea>
+                                <div class="input-actions">
+                                    <span class="char-counter" id="charCounter">0/500</span>
+                                    <button type="submit" class="send-btn" id="sendBtn">
+                                        <i class="fas fa-paper-plane"></i>
+                                        <span>Send</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                        <div class="input-footer">
+                            <p>
+                                <i class="fas fa-info-circle"></i>
+                                Powered by Google Gemini AI • For official information, visit
+                                <a href="https://www.ruet.ac.bd/" target="_blank">www.ruet.ac.bd</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Information Panel -->
+                <aside class="info-panel">
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <i class="fas fa-link"></i>
+                            <h3>Important Links</h3>
+                        </div>
+                        <div class="info-card-content">
+                            <a href="https://www.ruet.ac.bd/" target="_blank" class="info-link">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>Official Website</span>
+                            </a>
+                            <a href="https://admission.ruet.ac.bd" target="_blank" class="info-link">
+                                <i class="fas fa-user-graduate"></i>
+                                <span>Admission Portal</span>
+                            </a>
+                            <a href="https://library.ruet.ac.bd/" target="_blank" class="info-link">
+                                <i class="fas fa-book"></i>
+                                <span>Central Library</span>
+                            </a>
+                            <a href="https://www.ict-cell.ruet.ac.bd/" target="_blank" class="info-link">
+                                <i class="fas fa-laptop-code"></i>
+                                <span>ICT Cell</span>
+                            </a>
+                            <a href="https://sustainability.ruet.ac.bd/" target="_blank" class="info-link">
+                                <i class="fas fa-leaf"></i>
+                                <span>Sustainability</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Contact Info</h3>
+                        </div>
+                        <div class="info-card-content">
+                            <div class="contact-item">
+                                <i class="fas fa-map-pin"></i>
+                                <div>
+                                    <strong>Location</strong>
+                                    <p>Rajshahi, Bangladesh</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <strong>IICT Email</strong>
+                                    <p>director@iict.ruet.ac.bd</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-road"></i>
+                                <div>
+                                    <strong>From Dhaka</strong>
+                                    <p>250 km (5-6 hours)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <i class="fas fa-star"></i>
+                            <h3>Did You Know?</h3>
+                        </div>
+                        <div class="info-card-content">
+                            <div class="fact-item">
+                                <p>RUET is the 2nd oldest engineering university in Bangladesh</p>
+                            </div>
+                            <div class="fact-item">
+                                <p>The university was established in 1964</p>
+                            </div>
+                            <div class="fact-item">
+                                <p>All instruction is conducted in English</p>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About This Assistant</h4>
+                    <p>This intelligent FAQ assistant uses advanced AI to provide accurate information about RUET. For
+                        official announcements and updates, please visit the official website.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="https://www.ruet.ac.bd/page/overview" target="_blank">Overview</a></li>
+                        <li><a href="https://www.ruet.ac.bd/page/history" target="_blank">History</a></li>
+                        <li><a href="https://www.ruet.ac.bd/faculty" target="_blank">Faculties</a></li>
+                        <li><a href="https://www.ruet.ac.bd/undergraduate-studies" target="_blank">Undergraduate</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://www.ruet.ac.bd/postgraduate-studies" target="_blank">Postgraduate</a></li>
+                        <li><a href="https://www.ruet.ac.bd/page/campus-details" target="_blank">Campus Details</a></li>
+                        <li><a href="https://www.ruet.ac.bd/page/mission-and-vision" target="_blank">Mission &
+                                Vision</a></li>
+                        <li><a href="https://www.ruet.ac.bd/page/about-iict" target="_blank">About IICT</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RUET Intelligent FAQ Assistant. Powered by Google Gemini AI.</p>
+                <p>Rajshahi University of Engineering & Technology</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
